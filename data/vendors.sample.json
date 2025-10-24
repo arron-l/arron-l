@@ -1,0 +1,12 @@
+[
+  {"id":"cafe-roma","name":"Cafe Roma","category":"breakfast","city":"San Francisco","neighborhood":"North Beach","price_level":2,"rating":4.4,"duration_minutes":60,"open_hour":7,"close_hour":14,"tags":["coffee","pastries"]},
+  {"id":"moma","name":"SFMOMA","category":"museum","city":"San Francisco","neighborhood":"SoMa","price_level":2,"rating":4.7,"duration_minutes":120,"open_hour":10,"close_hour":17,"tags":["art","modern"]},
+  {"id":"mission-walk","name":"Mission Street Art Walk","category":"activity","city":"San Francisco","neighborhood":"Mission","price_level":1,"rating":4.6,"duration_minutes":120,"open_hour":9,"close_hour":18,"tags":["street-art","outdoor"]},
+  {"id":"tacolicious","name":"Tacolicious","category":"lunch","city":"San Francisco","neighborhood":"Mission","price_level":2,"rating":4.3,"duration_minutes":60,"open_hour":11,"close_hour":22,"tags":["mexican","tacos"]},
+  {"id":"gg-park","name":"Golden Gate Park","category":"park","city":"San Francisco","neighborhood":"Sunset","price_level":1,"rating":4.8,"duration_minutes":120,"open_hour":6,"close_hour":22,"tags":["outdoor","nature"]},
+  {"id":"house-of-prim","name":"House of Prime Rib","category":"dinner","city":"San Francisco","neighborhood":"Nob Hill","price_level":3,"rating":4.7,"duration_minutes":120,"open_hour":16,"close_hour":22,"tags":["steak","classic"]},
+  {"id":"trick-dog","name":"Trick Dog","category":"bar","city":"San Francisco","neighborhood":"Mission","price_level":2,"rating":4.5,"duration_minutes":120,"open_hour":17,"close_hour":1,"tags":["cocktails","nightlife"]},
+  {"id":"blue-bottle","name":"Blue Bottle Coffee","category":"coffee","city":"San Francisco","neighborhood":"Various","price_level":2,"rating":4.4,"duration_minutes":45,"open_hour":7,"close_hour":18,"tags":["coffee","light-bites"]},
+  {"id":"museum-de-young","name":"de Young Museum","category":"museum","city":"San Francisco","neighborhood":"Golden Gate Park","price_level":2,"rating":4.6,"duration_minutes":120,"open_hour":9,"close_hour":17,"tags":["art","history"]},
+  {"id":"tartine","name":"Tartine Bakery","category":"breakfast","city":"San Francisco","neighborhood":"Mission","price_level":2,"rating":4.6,"duration_minutes":60,"open_hour":7,"close_hour":15,"tags":["bakery","pastries"]}
+]
